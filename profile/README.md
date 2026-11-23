@@ -1,8 +1,4 @@
 <div align="center">
-  <a href="https://www.molecule.dev"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/molecule-dev/molecule/main/docs/assets/how-molecule-works-dark.svg">
-    <img src="https://raw.githubusercontent.com/molecule-dev/molecule/main/docs/assets/how-molecule-works-light.svg" alt="How Molecule works: describe an app, Synthase composes it from open-source @molecule packages, bonds make every provider swappable, and the result is plain TypeScript you own." width="100%">
-  </picture></a>
 
 # Molecule.dev
 
