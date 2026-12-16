@@ -4,7 +4,7 @@
 
 **Open-source, swappable building blocks for full-stack web, mobile, desktop, and backend apps — plus the CLI, MCP server, and AI IDE to wire and ship them.**
 
-[molecule.dev](https://www.molecule.dev) · [Packages](https://www.molecule.dev/packages) · [CLI & MCP](https://github.com/molecule-dev/mlcl) · [How it works](https://how-molecule-works.apps.mlcl.dev) · [Pricing](https://www.molecule.dev/pricing) · [Status](https://status.molecule.dev)
+[molecule.dev](https://www.molecule.dev) · [Packages](https://www.molecule.dev/packages) · [CLI & MCP](https://github.com/molecule-dev/mlcl) · [Pricing](https://www.molecule.dev/pricing) · [Status](https://status.molecule.dev)
 
 </div>
 
@@ -61,7 +61,6 @@ The `@molecule/*` packages, `mlcl` CLI, and MCP server are Apache-2.0 open sourc
 | --- | --- |
 | [**molecule**](https://github.com/molecule-dev/molecule) | The 1,900+ `@molecule/*` packages across 12 backends, 13 frontends, and desktop. Start here. |
 | [**mlcl**](https://github.com/molecule-dev/mlcl) | The `mlcl` CLI and `molecule-mcp` server, for you and any coding agent. |
-| [**how-molecule-works**](https://github.com/molecule-dev/how-molecule-works) | The interactive walkthrough, built and deployed on Molecule.dev. |
 
 ## Get started
 
