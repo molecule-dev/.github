@@ -2,7 +2,7 @@
 
 # Molecule.dev
 
-1,900+ open-source, swappable building blocks for web, mobile, desktop, and backend apps, plus the CLI, MCP server, and AI IDE to wire and ship them.
+2,100+ open-source, swappable building blocks for web, mobile, desktop, and backend apps, plus the CLI, MCP server, and AI IDE to wire and ship them.
 
 [molecule.dev](https://www.molecule.dev) · [Packages](https://www.molecule.dev/packages) · [CLI & MCP](https://github.com/molecule-dev/mlcl) · [Pricing](https://www.molecule.dev/pricing) · [Status](https://status.molecule.dev)
 
@@ -73,7 +73,7 @@ Change the second import to `-mysql` or `-sqlite` and your application code stay
 
 | Repo | What's in it |
 | --- | --- |
-| [**molecule**](https://github.com/molecule-dev/molecule) | 1,900+ `@molecule/*` packages across 12 backends, 13 frontends, and desktop. |
+| [**molecule**](https://github.com/molecule-dev/molecule) | 2,100+ `@molecule/*` packages across 12 backends, 13 frontends, and desktop. |
 | [**mlcl**](https://github.com/molecule-dev/mlcl) | The `mlcl` CLI and `molecule-mcp` server for terminals and coding agents. |
 
 <div align="center">
