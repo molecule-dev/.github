@@ -2,37 +2,56 @@
 
 # Molecule.dev
 
-**Open-source, swappable building blocks for full-stack web, mobile, desktop, and backend apps — plus the CLI, MCP server, and AI IDE to wire and ship them.**
+1,900+ open-source, swappable building blocks for web, mobile, desktop, and backend apps, plus the CLI, MCP server, and AI IDE to wire and ship them.
 
 [molecule.dev](https://www.molecule.dev) · [Packages](https://www.molecule.dev/packages) · [CLI & MCP](https://github.com/molecule-dev/mlcl) · [Pricing](https://www.molecule.dev/pricing) · [Status](https://status.molecule.dev)
 
 </div>
 
----
+## What Molecule gives you
 
-## What it is
+**Drops into existing apps**
 
-- **1,900+ composable `@molecule/*` packages** (Apache-2.0): auth, payments, databases, email, AI, search, realtime, uploads, analytics, error tracking, uptime monitoring, i18n, and more — working in new or existing apps across **12 backend stacks** (TypeScript Express/Hono/Fastify/NestJS, Python FastAPI, Go, Rust Axum, Ruby on Rails, Java Spring Boot, Elixir Phoenix, PHP Laravel, C# ASP.NET Core), **Tauri v2 desktop**, and **13 web, SSR, and native frontends** (React, Vue, Svelte, Solid, Angular, React Native, Next.js, Astro, SvelteKit, Nuxt, SwiftUI, Flutter, Kotlin Compose).
-- **Every capability sits behind an interface.** A **bond** (a provider package) connects it to a vendor, so switching providers changes one wiring import instead of rewriting app code.
-- **A CLI and MCP server** ([mlcl](https://github.com/molecule-dev/mlcl)) so you and your coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Zed, and more) can search packages by capability, read source-generated docs, add and wire them, swap providers, copy working examples, and run project checks.
-- **[molecule.dev](https://www.molecule.dev)**, where Synthase builds, previews, tests, and deploys full-stack apps from the same open-source packages.
+- Add auth, payments, databases, email, AI, search, storage, realtime, analytics, error tracking, uptime monitoring, and i18n into apps you already have.
+- Leaves your existing router, entry point, and tests alone.
 
-Start a new app from the packages you choose or from 150+ flagship templates (`npx mlcl create`).
+**Zero lock-in**
 
-## Add a capability to a project you already have
+- Every capability sits behind a typed interface, wired through a swappable provider package called a bond.
+- Switching databases, email services, or payment providers changes one import instead of rewriting app code.
+
+**Multi-stack**
+
+- 12 backend stacks (TypeScript Express/Hono/Fastify/NestJS, Python FastAPI, Go, Rust Axum, Ruby on Rails, Java Spring Boot, Elixir Phoenix, PHP Laravel, C# ASP.NET Core) and Tauri v2 desktop.
+- 13 web, SSR, and native frontends (React, Vue, Svelte, Solid, Angular, React Native, Next.js, Astro, SvelteKit, Nuxt, SwiftUI, Flutter, Kotlin Compose).
+
+**Built for coding agents and the browser**
+
+- Run `npx mlcl setup` to connect Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Windsurf, or Zed via the `molecule` MCP server.
+- Or build, preview, test, and deploy full-stack apps in the browser at [molecule.dev](https://www.molecule.dev).
+
+## Quick start
+
+Connect your coding agents once:
 
 ```bash
-npx mlcl search "send emails"                        # find a package by capability
-npx mlcl docs @molecule/api-emails-mailgun           # read its docs
-npx mlcl add @molecule/api-emails-mailgun --inject   # install it and wire it
-npx mlcl swap @molecule/api-emails-ses               # move to another vendor later
+npx mlcl setup
 ```
 
-Run `npx mlcl setup` once to configure the coding agents on your machine with the molecule MCP server, skills, and conventions (or connect web builders to the hosted MCP endpoint at `https://mcp.molecule.dev/mcp`).
+Or use the CLI directly in any project:
 
-## Why it's different
+```bash
+npx mlcl search "send emails"
+npx mlcl docs @molecule/api-emails-mailgun
+npx mlcl add @molecule/api-emails-mailgun --inject
+npx mlcl swap @molecule/api-emails-ses
+```
 
-Your code calls an interface, never a vendor SDK. A bond wires the provider at startup, so swapping Postgres for MySQL, or one payments provider for another, changes one import.
+For web builders, connect to the hosted MCP endpoint at `https://mcp.molecule.dev/mcp`.
+
+## How swapping works
+
+Your code calls the core interface, never a vendor SDK. A bond wires the provider at startup:
 
 ```typescript
 import { setPool, setStore } from '@molecule/api-database'
@@ -40,35 +59,24 @@ import { pool, store } from '@molecule/api-database-postgresql'
 
 setPool(pool)
 setStore(store)
-
-// Swap to MySQL or SQLite by changing the second import.
-// Application code keeps calling @molecule/api-database.
 ```
 
-Every package ships a README generated from its source, so an AI agent can wire it cleanly on the first pass — even on smaller models.
+Change the second import to `-mysql` or `-sqlite` and your application code stays the same.
 
-## Tested before and after you ship
+## Open source and pricing
 
-Every package is type-checked, linted, and tested. `npx mlcl check` runs a project's own typecheck, lint, build, and tests and reports the first actionable errors. New apps start with unit and Playwright E2E tests and an `AGENTS.md` that teaches any coding agent the project's conventions. On molecule.dev, built-in checks and autoruns catch regressions after edits and deploys.
-
-## No lock-in
-
-The `@molecule/*` packages, `mlcl` CLI, and MCP server are Apache-2.0 open source and free to use and self-host forever. Any molecule.dev project can push to your own git repo or export a bundle with its source code, PostgreSQL database dump, and environment variables (with placeholders for hosted services) to self-host anywhere. On molecule.dev, start on the Free tier (no card required, includes sandbox time and 1 live app) or upgrade to Pro or Team subscriptions — with optional prepaid usage and a monthly spend cap. See [Pricing](https://www.molecule.dev/pricing) and [Licensing](https://www.molecule.dev/licensing).
+- The `@molecule/*` packages, `mlcl` CLI, and MCP server are Apache-2.0 open source and free to use and self-host forever.
+- Export any molecule.dev project anytime with its source code, PostgreSQL database dump, and environment variables (with placeholders for hosted services).
+- On [molecule.dev](https://www.molecule.dev), start on the Free tier (no card required, includes sandbox time and 1 live app), or upgrade to Pro or Team with optional prepaid usage and a monthly spend cap. See [Pricing](https://www.molecule.dev/pricing) and [Licensing](https://www.molecule.dev/licensing).
 
 ## Repositories
 
 | Repo | What's in it |
 | --- | --- |
-| [**molecule**](https://github.com/molecule-dev/molecule) | The 1,900+ `@molecule/*` packages across 12 backends, 13 frontends, and desktop. Start here. |
-| [**mlcl**](https://github.com/molecule-dev/mlcl) | The `mlcl` CLI and `molecule-mcp` server, for you and any coding agent. |
-
-## Get started
-
-Find a package with `npx mlcl search <capability>`, set up your coding agents with `npx mlcl setup`, or describe an app at **[molecule.dev](https://www.molecule.dev)**.
+| [**molecule**](https://github.com/molecule-dev/molecule) | 1,900+ `@molecule/*` packages across 12 backends, 13 frontends, and desktop. |
+| [**mlcl**](https://github.com/molecule-dev/mlcl) | The `mlcl` CLI and `molecule-mcp` server for terminals and coding agents. |
 
 <div align="center">
-
----
 
 Molecule Dev, Inc. · Apache-2.0
 
